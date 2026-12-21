@@ -1,0 +1,15 @@
+# STM32CubeIDE build output and generated drivers
+firmware/Debug/
+firmware/Release/
+firmware/Drivers/
+firmware/.settings/
+*.launch
+# host tests
+tests/host/test_runner
+tests/host/ppg_trace
+tests/host/*.csv
+# misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
